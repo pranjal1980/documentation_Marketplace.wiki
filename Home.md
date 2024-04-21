@@ -10,8 +10,7 @@ Go to core>resources>views>ttemplates>basic>markets.blade.php
 
 ##OLD CODE
 ```
-<!-- </button>
-                                    </h2>
+
                                     <div id="question-{{ $question->id }}" class="accordion-collapse collapse show">
                                         <div class="accordion-body">
                                             <ul class="list list--row odd-list__options">
