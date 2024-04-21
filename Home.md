@@ -8,29 +8,7 @@ Go to core>resources>views>ttemplates>basic>markets.blade.php
 
 #Reaplace the div from line no 32 to 69 
 
-##OLD CODE
-```
 
-                                    <div id="question-{{ $question->id }}" class="accordion-collapse collapse show">
-                                        <div class="accordion-body">
-                                            <ul class="list list--row odd-list__options">
-                                                @forelse ($question->options as $option)
-                                                    <li>
-                                                        <button class="odd-list__option oddBtn @if (in_array($option->id, $optionsId)) active @endif @if ($option->locked) locked @endif" data-option_id="{{ $option->id }}">
-                                                            <span class="odd-list__option-text">{{ __($option->name) }}</span>
-                                                            <span class="odd-list__option-ratio">{{ rateData($option->odds) }} </span>
-                                                        </button>
-                                                    </li>
-                                                @empty
-                                                    <small class="text-muted"> @lang('No odds available for now')</small>
-                                                @endforelse
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        @empty
-```
 
 ## NEW CODE
 ```
@@ -119,6 +97,29 @@ Go to core>resources>views>ttemplates>basic>markets.blade.php
                         </div>
                     </div>
                 </div>
+```
+##OLD CODE
+```
+
+                                    <div id="question-{{ $question->id }}" class="accordion-collapse collapse show">
+                                        <div class="accordion-body">
+                                            <ul class="list list--row odd-list__options">
+                                                @forelse ($question->options as $option)
+                                                    <li>
+                                                        <button class="odd-list__option oddBtn @if (in_array($option->id, $optionsId)) active @endif @if ($option->locked) locked @endif" data-option_id="{{ $option->id }}">
+                                                            <span class="odd-list__option-text">{{ __($option->name) }}</span>
+                                                            <span class="odd-list__option-ratio">{{ rateData($option->odds) }} </span>
+                                                        </button>
+                                                    </li>
+                                                @empty
+                                                    <small class="text-muted"> @lang('No odds available for now')</small>
+                                                @endforelse
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        @empty
 ```
 
 
