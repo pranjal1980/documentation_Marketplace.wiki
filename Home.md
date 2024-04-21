@@ -9,7 +9,7 @@ Go to core>resources>views>ttemplates>basic>markets.blade.php
 #Reaplace the div from line no 32 to 69 
 
 ##OLD CODE
-
+```
 <!-- </button>
                                     </h2>
                                     <div id="question-{{ $question->id }}" class="accordion-collapse collapse show">
@@ -31,10 +31,10 @@ Go to core>resources>views>ttemplates>basic>markets.blade.php
                                 </div>
                             </div>
                         @empty -->
-
+```
 
 ## NEW CODE
-
+```
 <div class="odd-list__body">
                     <div class="odd-list__body-content">
                         <div class="odd-list__title">@lang('Markets')</div>
@@ -120,7 +120,7 @@ Go to core>resources>views>ttemplates>basic>markets.blade.php
                         </div>
                     </div>
                 </div>
-
+```
 
 
 
