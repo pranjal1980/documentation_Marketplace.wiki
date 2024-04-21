@@ -29,7 +29,7 @@ Go to core>resources>views>ttemplates>basic>markets.blade.php
                                     </div>
                                 </div>
                             </div>
-                        @empty -->
+                        @empty
 ```
 
 ## NEW CODE
